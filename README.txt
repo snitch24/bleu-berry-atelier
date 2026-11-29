@@ -3,7 +3,7 @@ BLEU & BERRY — THE LITTLE CHOCOLATE ATELIER
 
 WHAT THIS IS
 A fully responsive, high-fidelity pre-launch website prototype for Bleu & Berry,
-a small handmade chocolate brand by Kanak Jain.
+a small handmade chocolate brand.
 
 HOW TO OPEN
 Double-click index.html in a modern browser. Keep the assets/ folder beside it.
