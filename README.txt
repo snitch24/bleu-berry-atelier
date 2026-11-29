@@ -9,6 +9,14 @@ HOW TO OPEN
 Double-click index.html in a modern browser. Keep the assets/ folder beside it.
 The full design works offline except the optional Google Fonts (system fallbacks work).
 
+LOCAL DEVELOPMENT
+From this folder, run:
+
+  python3 -m http.server 4173 --bind 127.0.0.1
+
+Then open http://127.0.0.1:4173/ in a browser. Stop the server with Ctrl+C.
+Pushing changes to the main branch automatically republishes the GitHub Pages site.
+
 WHAT WORKS
 - Desktop and mobile navigation
 - Collection filters (everything, little pieces, bars)
